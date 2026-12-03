@@ -104,7 +104,7 @@ iframe {
 /* HOME
 ------------------------------- */
 .cover-home {
-    background-image: url(../images/cover-home-s.webp);
+    background-image: url(../images/ham.png);
 }
 .about {
     max-width: 736px;
@@ -309,7 +309,7 @@ iframe {
 
     /* HOME */
     .cover-home {
-        background-image: url(../images/cover-home-l.webp);
+        background-image: url(../images/ham.png);
     }
     .about {
         margin: 4rem auto 0;
